@@ -10,7 +10,7 @@
 #!/bin/bash
 
 # datadir="./data"
-option="3"
+option="No6_afterAging"
 datadir="./data/data${option}"
 outdir="./result/result${option}"
 mkdir -p $datadir

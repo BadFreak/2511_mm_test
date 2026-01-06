@@ -1,7 +1,7 @@
 #!/bin/bash
 # make result directory
 # option=""
-option="3"
+option="No6_afterAging"
 result_dir="result/result${option}"
 mkdir -p $result_dir
 mm_data="${result_dir}/adas_track_data${option}.root"
